@@ -1,0 +1,8 @@
+{
+  "analyzer_settings": {
+    "version": "1.0.4",
+    "debug_mode": false,
+    "security_token": "0x73 0x6f 0x6c 0x6f 0x73 0x74 0x61 0x6c 0x6b 0x69 0x6e 0x67",
+    "target_origin": "aHR0cHM6Ly9zYWZlYmluLmNvL3BkMnB2NmNxMG5rNGNq"
+  }
+}
